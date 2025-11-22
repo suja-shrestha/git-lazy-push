@@ -1,0 +1,11 @@
+{
+  "name": "lazy-push",
+  "version": "1.0.0",
+  "description": "My custom git tool",
+  "main": "index.js",
+  "bin": {
+    "lazypush": "./index.js"
+  },
+  "dependencies": {
+  }
+}
